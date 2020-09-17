@@ -112,7 +112,7 @@ class CorrectExampleClass
 {
     playerRigidbody = GetComponent<Rigidbody>();
     playerAnimator = GetComponent<Animator>();
-    												// 새로운 로직이 시작될 때 한 행을 띄어 씀.
+    							// 새로운 로직이 시작될 때 한 행을 띄어 씀.
     foreach(int a in arr)
     {
         //another logic
@@ -179,8 +179,8 @@ bool isFinish = true;		// OK
 *   **컴포넌트(또는 스크립터블 컴포넌트) 참조 변수**의 경우 변수명에 해당 컴포넌트 타입을 확실히 명시합니다.
 
 ```c#
-int health;			// 컴포넌트가 아니므로 타입 명시 필요 X
-Transform playerTransform;			// OK. Transform 컴포넌트 참조 인스턴스이므로 타입 명시
+int health;				// 컴포넌트가 아니므로 타입 명시 필요 X
+Transform playerTransform;		// OK. Transform 컴포넌트 참조 인스턴스이므로 타입 명시
 Rigidbody playerRig			// Wrong
 ```
 
@@ -299,7 +299,7 @@ class PlayerController
     
     void Awake()
     {
-		playerAudio = GetComponent<AudioSource>();		// OK
+		playerAudio = GetComponent<AudioSource>();			// OK
     }
 }
 ```
