@@ -60,7 +60,7 @@ class ExampleClass
 ```c#
 class ExampleClass
 {
-    if(shortStatementOnSingleLine) break;		// Wrong
+    if(shortStatementOnSingleLine) break;	// Wrong
     
     else
         break;					// OK
@@ -147,7 +147,7 @@ class WrongExampleClass {
 ```c#
 //....
 
-int GetField() {return this.field};		// Wrong
+int GetField() {return this.field};			// Wrong
 
 void SetField(int field) 
 { 
@@ -173,15 +173,15 @@ class PlayerController
 
 ```c#
 bool finish = true;		// Wrong
-bool isFinish = true;	// OK
+bool isFinish = true;		// OK
 ```
 
 *   **컴포넌트(또는 스크립터블 컴포넌트) 참조 변수**의 경우 변수명에 해당 컴포넌트 타입을 확실히 명시합니다.
 
 ```c#
-int health;						// 컴포넌트가 아니므로 타입 명시 필요 X
-Transform playerTransform; 		// OK. Transform 컴포넌트 참조 인스턴스이므로 타입 명시
-Rigidbody playerRig				// Wrong
+int health;			// 컴포넌트가 아니므로 타입 명시 필요 X
+Transform playerTransform;			// OK. Transform 컴포넌트 참조 인스턴스이므로 타입 명시
+Rigidbody playerRig			// Wrong
 ```
 
 *   **메서드(함수), 이벤트, 람다식 등**은 **동사+목적어** 또는 **동사+전치사+목적어** 형태로 명명합니다.
@@ -293,13 +293,15 @@ class MyClass
 ```c#
 class PlayerController
 {
-    private Rigidbody playerRigidbody = GetComponent<Rigidbody>();
+    private Rigidbody playerRigidbody = GetComponent<Rigidbody>();		// X
     
     private AudioSource playerAudio;
     
     void Awake()
     {
-		playerAudio = GetComponent<
+		playerAudio = GetComponent<AudioSource>();		// OK
     }
 }
 ```
+
+
