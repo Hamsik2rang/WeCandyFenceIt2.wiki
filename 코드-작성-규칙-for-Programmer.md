@@ -206,7 +206,7 @@ void GoForBattle()
 }
 ```
 
-*   **인터페이스**는 이름 앞에 **'대문자 i'**를 명시합니다.
+*   **인터페이스**는 이름 앞에 **'대문자 i'** 를 명시합니다.
 
 ```c#
 // Wrong
@@ -221,7 +221,7 @@ public interface IStatus
 }
 ```
 
-*   **추상 클래스**는 이름 앞에 **'Ab'**를 명시합니다.
+*   **추상 클래스**는 이름 앞에 **'Ab'** 를 명시합니다.
 
 ```c#
 // Wrong
@@ -236,7 +236,7 @@ public abstract class AbController
 }
 ```
 
-*   **코루틴(Corountine)** 은 이름 뒤에 **'Coroutine'**을 명시합니다.
+*   **코루틴(Corountine)** 은 이름 뒤에 **'Coroutine'** 을 명시합니다.
 
 #### 3.2. 작성 스타일
 
@@ -303,5 +303,3 @@ class PlayerController
     }
 }
 ```
-
-
