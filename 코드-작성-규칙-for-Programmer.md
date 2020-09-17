@@ -14,15 +14,20 @@
         -   배치
 3.  변수/함수 
     1.  명명법
+        
+        -   접근 제한자(Access Modifier)
+        
         -   특정 오브젝트에만 사용되는 변수
         -   논리형 변수(bool)
         -   컴포넌트 참조 변수
         -   메서드(함수), 이벤트, 람다식 등
         -   인터페이스
         -   추상 클래스
+        
     2.  작성 스타일
         -   변수
         -   그 외
+    
     3.  인스턴스 초기화
 
 ----
@@ -158,6 +163,20 @@ void SetField(int field)
 ### 3. 변수/함수
 
 #### 3.1. 명명법
+
+*   필드, 메서드의 **접근 제한자**는 **private의 경우만 생략**하며, 클래스의 접근 제한자는 반드시 명시합니다.
+
+```c#
+// OK
+public class ModifierClass
+{
+    int a;				// OK
+    private int b;			// Wrong
+    public int c;			// OK
+    public static int d;	        // OK
+    protected e;			// OK
+}
+```
 
 *   **특정 오브젝트에게만 사용되는 변수**는 오브젝트명을 변수명 앞에 명시합니다.
 
