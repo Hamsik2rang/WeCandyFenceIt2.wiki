@@ -30,9 +30,9 @@
     
     3.  인스턴스 초기화
 
-----
+---
 
-### 1. 개요
+## 1. 개요
 
 본 문서는 클라이언트 프로그래머 간 코딩 스타일 통일을 위한 코드 작성 규칙 문서입니다.
 
@@ -42,9 +42,9 @@
 
 ---
 
-### 2. 들여쓰기 및 중괄호
+## 2. 들여쓰기 및 중괄호
 
-#### 2.1. 들여쓰기 규칙
+### 2.1. 들여쓰기 규칙
 
 *   **들여쓰기(indent)** 는 공백 4칸을 사용합니다.
 
@@ -125,7 +125,7 @@ class CorrectExampleClass
 }
 ```
 
-#### 2.2. 중괄호 규칙
+### 2.2. 중괄호 규칙
 
 *   **중괄호**는 기본적으로 **BSD Style**로 작성합니다.
 
@@ -147,7 +147,7 @@ class WrongExampleClass {
 }
 ```
 
-*   **여는 중괄호 ' { '** 는 반드시 새 줄에 배치하며, **닫는 중괄호 ' } '** 는 여는 중괄호와 다른 줄에 배치합니다.
+*   **여는 중괄호 ' { '** 는 일반적으로 새 줄에 배치하며, **닫는 중괄호 ' } '** 는 여는 중괄호와 다른 줄에 배치합니다.
 
 ```c#
 //....
@@ -160,9 +160,20 @@ void SetField(int field)
 }
 ```
 
-### 3. 변수/함수
+*   단, **열거체**와 **자동 프로퍼티** , **배열** 등 **단순히 이니셜라이저를 나열하는 경우** 한 줄에 중괄호를 배치할 수 있습니다.
 
-#### 3.1. 명명법
+```c#
+//...
+
+int myField {get; private set;}
+enum myEnumeratror {zero, one, two, three};
+```
+
+-----
+
+## 3. 변수/함수
+
+### 3.1. 명명법
 
 *   필드, 메서드의 **접근 제한자**는 **private의 경우만 생략**하며, 클래스의 접근 제한자는 반드시 명시합니다.
 
@@ -173,7 +184,7 @@ public class ModifierClass
     int a;				// OK
     private int b;			// Wrong
     public int c;			// OK
-    public static int d;	        // OK
+    public static int d;		// OK
     protected e;			// OK
 }
 ```
@@ -213,7 +224,7 @@ void MyField()
 }
 
 // OK
-void GeyMyField()
+void GetMyField()
 {
     return myField;
 }
@@ -244,7 +255,7 @@ public interface IStatus
 
 ```c#
 // Wrong
-public absract class Controller
+public abstract class Controller
 {
     //...
 }
@@ -256,8 +267,21 @@ public abstract class AbController
 ```
 
 *   **코루틴(Corountine)** 은 이름 뒤에 **'Coroutine'** 을 명시합니다.
+```c#
+// Wrong
+IEnumerator ObjectMove()
+{
+    //...
+}
 
-#### 3.2. 작성 스타일
+// OK
+IEnumerator ObjectMoveCoroutine()
+{
+    //...
+}
+```
+
+### 3.2. 작성 스타일
 
 *   **변수**의 경우 **Camel style**로 표기합니다.
 
@@ -305,7 +329,7 @@ class MyClass
 }
 ```
 
-#### 3.3. 인스턴스 초기화
+### 3.3. 인스턴스 초기화
 
 *   **전역 인스턴스**의 경우 예외적인 경우가 아닌 한 **Awake**와 같은 생성자 역할 메서드에서 참조 관계를 설정합니다.
 
